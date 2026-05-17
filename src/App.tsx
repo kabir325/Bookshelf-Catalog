@@ -1,9 +1,17 @@
+import { useEffect } from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Home from "@/pages/Home";
 import BookDetail from "@/pages/BookDetail";
 import BookForm from "@/pages/BookForm";
+import { useBooksStore } from "@/store/booksStore";
 
 export default function App() {
+  const hydrate = useBooksStore((s) => s.hydrate);
+
+  useEffect(() => {
+    void hydrate();
+  }, [hydrate]);
+
   return (
     <Router>
       <Routes>
