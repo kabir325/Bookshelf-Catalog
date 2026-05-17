@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --paper: #ede9e6;
+  --sand: #c9996b;
+  --ink: #5c4f4a;
+  --sage: #5c766d;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 600px at 10% 10%, rgba(201, 153, 107, 0.18), rgba(201, 153, 107, 0) 60%),
+    radial-gradient(900px 520px at 80% 30%, rgba(92, 118, 109, 0.16), rgba(92, 118, 109, 0) 55%),
+    linear-gradient(180deg, rgba(237, 233, 230, 1), rgba(237, 233, 230, 1));
+}
+
+::selection {
+  background: rgba(201, 153, 107, 0.35);
+}
+
+*:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(201, 153, 107, 0.28);
+  border-radius: 0.5rem;
+}
+
+@layer utilities {
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

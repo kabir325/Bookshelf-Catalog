@@ -1,0 +1,69 @@
+[
+  {
+    "id": "bk-letters-stoic",
+    "title": "Letters from a Stoic",
+    "author": "Seneca",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780140442106-L.jpg",
+    "rating": 5,
+    "status": "read",
+    "dateFinished": "2024-11-18",
+    "notes": "Short, sharp, and surprisingly practical.",
+    "tags": ["Philosophy", "Classics"]
+  },
+  {
+    "id": "bk-atomic-habits",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",
+    "rating": 4,
+    "status": "read",
+    "dateFinished": "2025-01-09",
+    "notes": "Simple systems beat motivation.",
+    "tags": ["Self-Improvement", "Productivity"]
+  },
+  {
+    "id": "bk-left-hand-darkness",
+    "title": "The Left Hand of Darkness",
+    "author": "Ursula K. Le Guin",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780441478125-L.jpg",
+    "rating": 5,
+    "status": "read",
+    "dateFinished": "2025-03-02",
+    "notes": "A quiet masterpiece with immense depth.",
+    "tags": ["Science Fiction", "Classics"]
+  },
+  {
+    "id": "bk-pride-prejudice",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg",
+    "rating": 4,
+    "status": "read",
+    "dateFinished": "2025-04-12",
+    "notes": "Witty, precise, and endlessly readable.",
+    "tags": ["Fiction", "Classics"]
+  },
+  {
+    "id": "bk-deep-work",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781455586691-L.jpg",
+    "rating": 4,
+    "status": "read",
+    "dateFinished": "2025-06-07",
+    "notes": "A strong case for protecting focus.",
+    "tags": ["Productivity", "Nonfiction"]
+  },
+  {
+    "id": "bk-the-hobbit",
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg",
+    "rating": 5,
+    "status": "read",
+    "dateFinished": "2025-09-21",
+    "notes": "Comforting, adventurous, perfectly paced.",
+    "tags": ["Fantasy", "Classics"]
+  }
+]
+
